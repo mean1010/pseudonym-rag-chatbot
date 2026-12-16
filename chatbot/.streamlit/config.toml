@@ -1,0 +1,11 @@
+# Streamlit 화면 테마 (색상·글꼴)
+[theme]
+base = "light"
+primaryColor = "#2747D0"
+backgroundColor = "#F4F6FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#18213A"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
