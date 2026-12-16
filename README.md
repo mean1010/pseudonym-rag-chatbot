@@ -15,6 +15,7 @@
 | [`rag_chatbot.zip`](rag_chatbot.zip) | 챗봇 전체 압축파일 (코드 + 가이드라인 PDF, 내려받아 바로 실행 가능) |
 | [`chatbot/`](chatbot/) | 챗봇 소스 코드 (모든 파일에 상세 주석) |
 | [`images/`](images/) | README용 화면 캡처, 구조도 |
+| [`코드_주석달기_과제/`](코드_주석달기_과제/) | 코드 주석달기 과제: LSTM, Transformer Encoder, BERT 실습 코드에 주석 추가 |
 
 ## 🧭 주제 선정 배경
 
